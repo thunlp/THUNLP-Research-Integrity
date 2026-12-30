@@ -1,0 +1,4 @@
+interface:
+  display_name: "THUNLP 投稿前实验核查"
+  short_description: "追溯正文和附录的全部实验图表，对照论文与代码，独立复算主实验指标并出具中文报告。"
+  default_prompt: "请使用 $paper-integrity-audit 从当前项目的 README.md 开始，完成投稿前实验核查，按影响排序，保存本轮中文报告并列明无法验证的事项。"
